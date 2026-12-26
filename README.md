@@ -14,6 +14,12 @@ The project investigates the integration of Efficient Channel Attention (ECA), M
 - Compare the performance and computational efficiency of five experimental models.
 - Develop a Streamlit application for practical maize leaf disease prediction.
 
+## 🖥️ MaizeCare AI Application
+
+MaizeCare AI provides an interactive Streamlit interface for maize leaf disease classification. Users can upload maize leaf images and explore predictions using five trained research models.
+
+![MaizeCare AI Application](visuals/app_homepage.webp)
+
 ## 📊 Dataset
 
 The research uses images from:

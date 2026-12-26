@@ -1,0 +1,5 @@
+class_name,train,val,test
+Common_Rust,913,196,196
+Grey_Leaf_Spot,403,86,86
+Healthy,810,174,174
+Northern_Leaf_Blight,815,174,175

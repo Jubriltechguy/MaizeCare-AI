@@ -1,0 +1,6 @@
+streamlit>=1.35,<2
+torch>=2.5,<3
+torchvision>=0.20,<1
+Pillow>=10
+pandas>=2,<3
+jinja2>=3

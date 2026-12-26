@@ -1,0 +1,12 @@
+study,approach,dataset,accuracy_pct,precision_pct,recall_pct,params_m,source
+Bi et al.,Improved Mobilev3,33409 augmented,98.23,98.26,98.26,4.36,"Sun and Huo (2025), Table 5, DOI: 10.1049/ipr2.13288"
+Amin et al.,Fusion of CNN,15408 augmented,98.56,98.31,98.27,16.2,"Sun and Huo (2025), Table 5, DOI: 10.1049/ipr2.13288"
+Hu et al.,LFMNet,10875 augmented,94.12,94.26,94.12,0.88,"Sun and Huo (2025), Table 5, DOI: 10.1049/ipr2.13288"
+Masood et al.,Improved faster-RCNN,2112 raw,97.89,98.2,97.78,23.91,"Sun and Huo (2025), Table 5, DOI: 10.1049/ipr2.13288"
+Elmasry et al.,DenseNetDNN,4126 raw,96.1,95.2,95.8,8.29,"Sun and Huo (2025), Table 5, DOI: 10.1049/ipr2.13288"
+Sun and Huo (2025),Improved EfficientNet,14283 augmented,98.32,98.29,98.25,4.34,"Sun and Huo (2025), Table 5, DOI: 10.1049/ipr2.13288"
+This study M1,Baseline,4202 cleaned; 631 test,97.78129952456418,97.57604497842141,96.84788799240627,4.012672,Current experiment
+This study M2,ECA,4202 cleaned; 631 test,96.03803486529318,95.51450294083645,94.56786900806834,3.376208,Current experiment
+This study M3,MixStyle,4202 cleaned; 631 test,97.30586370839937,96.59051069299989,96.55185097294732,4.012672,Current experiment
+This study M4,Weighted Focal Loss,4202 cleaned; 631 test,97.46434231378764,96.97877901146529,96.39902705268155,4.012672,Current experiment
+This study M5,Proposed,4202 cleaned; 631 test,96.67194928684627,96.33115959311934,95.71535358329379,3.376208,Current experiment

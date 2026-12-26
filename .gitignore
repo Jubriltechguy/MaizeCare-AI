@@ -1,0 +1,42 @@
+# Dataset
+dataset/
+
+# Trained model weights
+saved_models/
+*.pth
+*.pt
+*.h5
+*.keras
+*.ckpt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.idea/
+.vscode/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Credentials
+.env
+
+# Temporary files
+*.log
+*.tmp
+# Private dataset metadata
+results/dataset_metadata.csv
+results/raw_dataset_metadata.csv
+results/train_metadata.csv
+results/val_metadata.csv
+results/test_metadata.csv
+results/excluded_images.csv
+
+# Dataset sample images - check permissions before publishing
+visuals/preprocessing/sample_images.png
